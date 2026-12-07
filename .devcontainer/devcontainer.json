@@ -25,11 +25,11 @@
     },
 
     // Forward ports for Hugo development server
-    "forwardPorts": [1313],
+    "forwardPorts": [${localEnv:HUGO_PORT}],
     
     // Set the default port attributes
     "portsAttributes": {
-        "1313": {
+        "${localEnv:HUGO_PORT}": {
             "label": "Hugo",
             "onAutoForward": "notify"
         }
