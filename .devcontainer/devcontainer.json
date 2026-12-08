@@ -1,6 +1,6 @@
 {
     "name": "Hugo",
-    "dockerComposeFile": "docker-compose.yml",
+    "dockerComposeFile": "compose.yaml",
     "service": "hugo",
     
     // Configure tool-specific properties
@@ -21,17 +21,6 @@
                     "*.toml": "toml"
                 }
             }
-        }
-    },
-
-    // Forward ports for Hugo development server
-    "forwardPorts": [1313],
-    
-    // Set the default port attributes
-    "portsAttributes": {
-        "1313": {
-            "label": "Hugo",
-            "onAutoForward": "notify"
         }
     },
 
