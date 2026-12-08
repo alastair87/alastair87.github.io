@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   hugo:
     build:
@@ -10,6 +8,7 @@ services:
     working_dir: /workspace
     command: sleep infinity
     ports:
-      - "1313:1313"
+      - "${HUGO_PORT:-1313}:${HUGO_PORT:-1313}"
     environment:
       - HUGO_ENV=development
+      - HUGO_PORT=${HUGO_PORT:-1313}
